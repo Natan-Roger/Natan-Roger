@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./Criar_GIF_para_perfil_GitHub_12b7c8d9_1080p.mp4" width="100%" />
+  <img src="./Criar_GIF_para_perfil_GitHub_12b7c8d9.gif" width="100%" />
 </div>
 
 <br/>
