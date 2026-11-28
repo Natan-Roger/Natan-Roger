@@ -1,1 +1,3 @@
-Curso sobre aplicação do marketing digital no empreendedorismo, abordando estratégias digitais para empresas, inbound marketing, vendarketing, métricas de marketing e estruturação de um departamento de marketing digital. Carga horária de 2 horas.
+<div align="center">
+  <img src="./natan-roger-banner.gif" width="100%" alt="Natan Roger - Tecnologia, IoT e IA">
+</div>
