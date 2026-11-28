@@ -5,7 +5,7 @@
 <br/>
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Ol%C3%A1%2C+eu+sou+Natan+Roger;Desenvolvedor+de+IoT;Estudante+de+Intelig%C3%AAncia+Artificial;Desenvolvimento+de+Sites;Explorando+IA+e+Automa%C3%A7%C3%A3o" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&lines=Desenvolvedor+de+IoT;Estudante+de+Intelig%C3%AAncia+Artificial;Desenvolvimento+de+Sites;Explorando+IA+e+Automa%C3%A7%C3%A3o" />
 
 </div>
 
