@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./natan-roger-banner.gif" width="100%" />
+  <img src="./natan-roger-original-editado.gif" width="100%" />
 </div>
 
 <br/>
